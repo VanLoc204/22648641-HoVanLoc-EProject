@@ -6,8 +6,6 @@
 ```bash
 docker compose up --build
 ```
-![Build Docker Compose](./public/image/build_docker_compose_up.png)
-
 ### Chạy ở chế độ nền
 ```bash
 docker-compose up -d
