@@ -88,13 +88,14 @@ db.orders.find().pretty()
 
 ```
 EProject-Phase-1/
-├── api-gateway/          
-├── auth/                 
-├── product/              
-├── order/                
-├── utils/                
-├── public/               
-├── docker-compose.yml    
-├── package.json         
-└── README.MD            
+├── api-gateway/
+├── auth/
+├── product/
+├── order/
+├── utils/
+├── public/
+├── docker-compose.yml
+├── package.json
+├── package-lock.json
+└── README.MD    
 ```
